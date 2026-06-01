@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title lang-key="meta_title">Viaja Fácil USA – Ayuda con tu Visa Americana | DS-160 Assistance</title>
+<meta name="description" lang-key="meta_desc" content="Obtén tu visa a Estados Unidos con asistencia experta desde casa. Sistema inteligente de evaluación, formulario DS-160, preparación para entrevista. Visa USA ayuda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue:#0A3D62;--blue2:#0d4f80;--blue3:#1a6fa8;
+  --gold:#F4C542;--gold2:#e6b320;
+  --sky:#5DADE2;--sky2:#3498db;
+  --white:#fff;--off:#f7f9fc;--light:#e8f0f8;
+  --text:#1a2a3a;--muted:#5a7080;--border:#dde6ef;
+  --radius:14px;--radius-lg:22px;--radius-xl:32px;
+  --shadow:0 4px 24px rgba(10,61,98,.10);
+  --shadow-lg:0 12px 48px rgba(10,61,98,.16);
+  --font:'Sora',sans-serif;--font-serif:'Lora',serif;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--font);color:var(--text);background:var(--white);overflow-x:hidden}
+[data-lang]{display:none}[data-lang].active{display:block}
+span[data-lang]{display:none}span[data-lang].active{display:inline}
+
+/* ── NAV ─────────────────────────────────────────── */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(10,61,98,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08);transition:all .3s}
+.nav-inner{max-width:1180px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.logo-icon{width:36px;height:36px;background:var(--gold);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px}
+.logo-text{color:var(--white);font-weight:700;font-size:1.1rem;letter-spacing:-.01em}
+.logo-text span{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{color:rgba(255,255,255,.82);text-decoration:none;font-size:.88rem;font-weight:500;padding:7px 13px;border-radius:8px;transition:all .2s}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.lang-toggle{display:flex;background:rgba(255,255,255,.12);border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.15)}
+.lang-btn{border:none;background:transparent;color:rgba(255,255,255,.7);font-family:var(--font);font-size:.8rem;font-weight:600;padding:5px 12px;cursor:pointer;transition:all .2s;letter-spacing:.04em}
+.lang-btn.active{background:var(--gold);color:var(--blue);border-radius:18px}
+.nav-cta{background:var(--gold);color:var(--blue);border:none;border-radius:8px;padding:8px 18px;font-family:var(--font);font-weight:700;font-size:.85rem;cursor:pointer;transition:all .2s;white-space:nowrap}
+.nav-cta:hover{background:var(--gold2);transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all .3s}
+.mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:var(--blue);z-index:999;padding:16px 24px 24px;border-bottom:2px solid var(--gold)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;color:rgba(255,255,255,.85);text-decoration:none;font-size:1rem;font-weight:500;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+
+/* ── HERO ─────────────────────────────────────────── */
+#hero{min-height:100vh;background:linear-gradient(135deg,#061e31 0%,#0A3D62 45%,#0d5080 100%);position:relative;display:flex;align-items:center;overflow:hidden;padding-top:64px}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-bg::before{content:'';position:absolute;inset:0;background:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><radialGradient id="g1" cx="70%" cy="40%"><stop offset="0%" stop-color="%235DADE2" stop-opacity="0.15"/><stop offset="100%" stop-color="transparent"/></radialGradient><radialGradient id="g2" cx="20%" cy="80%"><stop offset="0%" stop-color="%23F4C542" stop-opacity="0.08"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs><rect fill="url(%23g1)" width="1200" height="800"/><rect fill="url(%23g2)" width="1200" height="800"/></svg>');background-size:cover}
+.hero-dots{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.06) 1px,transparent 1px);background-size:40px 40px}
+.hero-plane{position:absolute;right:-60px;top:50%;transform:translateY(-50%);font-size:320px;opacity:.04;user-select:none;animation:floatPlane 8s ease-in-out infinite}
+@keyframes floatPlane{0%,100%{transform:translateY(-50%) translateX(0)}50%{transform:translateY(-52%) translateX(-20px)}}
+.hero-content{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:80px 24px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero-left{}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(244,197,66,.15);border:1px solid rgba(244,197,66,.3);color:var(--gold);font-size:.78rem;font-weight:600;padding:6px 14px;border-radius:20px;margin-bottom:24px;letter-spacing:.05em}
+.hero-badge::before{content:'✦'}
+h1{font-size:clamp(2rem,4.5vw,3.4rem);font-weight:800;color:#fff;line-height:1.1;letter-spacing:-.03em;margin-bottom:20px}
+h1 em{font-style:normal;color:var(--gold)}
+.hero-sub{font-size:1.1rem;color:rgba(255,255,255,.72);line-height:1.7;margin-bottom:36px;max-width:480px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-primary{background:var(--gold);color:var(--blue);border:none;border-radius:12px;padding:15px 28px;font-family:var(--font);font-weight:700;font-size:1rem;cursor:pointer;transition:all .25s;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn-primary:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(244,197,66,.4)}
+.btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.35);border-radius:12px;padding:14px 26px;font-family:var(--font);font-weight:600;font-size:1rem;cursor:pointer;transition:all .25s;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.hero-trust{display:flex;gap:24px;margin-top:36px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.65);font-size:.82rem;font-weight:500}
+.trust-item span{font-size:1rem}
+.hero-card{background:rgba(255,255,255,.06);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius-xl);padding:28px;position:relative}
+.hero-card-title{color:rgba(255,255,255,.55);font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+.prob-display{text-align:center;margin-bottom:20px}
+.prob-circle{width:120px;height:120px;margin:0 auto 12px;position:relative}
+.prob-circle svg{transform:rotate(-90deg)}
+.prob-circle circle{fill:none;stroke:rgba(255,255,255,.1);stroke-width:8}
+.prob-circle .track{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:339;stroke-dashoffset:68;transition:stroke-dashoffset 1s ease}
+.prob-num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.prob-num strong{font-size:2rem;font-weight:800;color:#fff}
+.prob-num small{font-size:.7rem;color:rgba(255,255,255,.5);margin-top:-4px}
+.prob-label{color:var(--gold);font-size:.9rem;font-weight:600}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.mini-stat{background:rgba(255,255,255,.06);border-radius:10px;padding:12px;text-align:center}
+.mini-stat strong{display:block;font-size:1.4rem;font-weight:800;color:#fff}
+.mini-stat small{color:rgba(255,255,255,.5);font-size:.72rem}
+
+/* ── SECTION SHARED ─────────────────────────────────── */
+section{padding:96px 24px}
+.section-inner{max-width:1180px;margin:0 auto}
+.section-label{display:inline-block;background:var(--light);color:var(--blue);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;padding:6px 16px;border-radius:20px;margin-bottom:14px}
+.section-title{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:800;color:var(--blue);letter-spacing:-.03em;margin-bottom:14px;line-height:1.15}
+.section-sub{color:var(--muted);font-size:1.05rem;line-height:1.7;max-width:560px}
+.section-header{margin-bottom:52px}
+
+/* ── SERVICES ─────────────────────────────────────── */
+#services{background:var(--off)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.service-card{background:var(--white);border-radius:var(--radius-lg);padding:32px;border:1px solid var(--border);transition:all .3s;position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--sky));opacity:0;transition:opacity .3s}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.service-card:hover::before{opacity:1}
+.service-icon{width:56px;height:56px;background:var(--light);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;transition:all .3s}
+.service-card:hover .service-icon{background:var(--blue);transform:scale(1.1)}
+.service-title{font-size:1.1rem;font-weight:700;color:var(--blue);margin-bottom:10px}
+.service-desc{color:var(--muted);font-size:.92rem;line-height:1.65}
+
+/* ── PROBABILITY QUIZ ──────────────────────────────── */
+#quiz{background:linear-gradient(135deg,#061e31,#0A3D62);padding:96px 24px;position:relative;overflow:hidden}
+#quiz::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 80% 50%,rgba(93,173,226,.12) 0%,transparent 60%)}
+.quiz-inner{max-width:800px;margin:0 auto;position:relative;z-index:1}
+.quiz-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-xl);padding:48px;backdrop-filter:blur(12px)}
+.quiz-header{text-align:center;margin-bottom:36px}
+.quiz-badge{display:inline-block;background:rgba(244,197,66,.15);border:1px solid rgba(244,197,66,.3);color:var(--gold);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:5px 14px;border-radius:20px;margin-bottom:16px}
+.quiz-title{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;color:#fff;letter-spacing:-.02em;margin-bottom:10px}
+.quiz-sub{color:rgba(255,255,255,.6);font-size:.95rem}
+/* progress bar */
+.quiz-progress-wrap{margin-bottom:32px}
+.quiz-progress-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.quiz-step-label{color:rgba(255,255,255,.5);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.quiz-step-frac{color:var(--gold);font-size:.82rem;font-weight:700}
+.quiz-progress{background:rgba(255,255,255,.1);border-radius:6px;height:6px;overflow:hidden}
+.quiz-bar{height:100%;background:linear-gradient(90deg,var(--gold),var(--sky));border-radius:6px;transition:width .5s ease;width:0%}
+/* category pill */
+.quiz-cat-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(93,173,226,.15);border:1px solid rgba(93,173,226,.3);color:var(--sky);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:14px}
+.quiz-cat-weight{opacity:.7;font-weight:600}
+.quiz-step{display:none}
+.quiz-step.active{display:block;animation:fadeIn .3s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.quiz-q{color:#fff;font-size:1.08rem;font-weight:600;margin-bottom:18px;line-height:1.55}
+.quiz-options{display:grid;gap:10px}
+.quiz-opt{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);border-radius:12px;padding:13px 18px;color:rgba(255,255,255,.85);font-family:var(--font);font-size:.93rem;cursor:pointer;transition:all .2s;text-align:left;width:100%;display:flex;align-items:center;gap:12px}
+.quiz-opt:hover,.quiz-opt.selected{background:rgba(244,197,66,.12);border-color:var(--gold);color:#fff}
+.quiz-opt.selected{background:rgba(244,197,66,.18)}
+.opt-letter{width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;flex-shrink:0;transition:all .2s;color:rgba(255,255,255,.6)}
+.quiz-opt.selected .opt-letter{background:var(--gold);border-color:var(--gold);color:var(--blue)}
+.quiz-opt:hover .opt-letter{border-color:var(--gold);color:var(--gold)}
+.quiz-nav{display:flex;gap:12px;margin-top:24px;justify-content:space-between;align-items:center}
+.quiz-nav-left{display:flex;align-items:center}
+.quiz-nav-right{display:flex;gap:10px}
+.quiz-btn-back{background:transparent;border:1.5px solid rgba(255,255,255,.2);color:rgba(255,255,255,.7);border-radius:10px;padding:11px 22px;font-family:var(--font);font-weight:600;font-size:.9rem;cursor:pointer;transition:all .2s}
+.quiz-btn-back:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.quiz-btn-next{background:var(--gold);border:none;color:var(--blue);border-radius:10px;padding:11px 24px;font-family:var(--font);font-weight:700;font-size:.9rem;cursor:pointer;transition:all .2s}
+.quiz-btn-next:hover{background:var(--gold2);transform:translateY(-1px)}
+.quiz-btn-next:disabled{opacity:.45;cursor:not-allowed;transform:none}
+/* ── RESULT ── */
+.quiz-result{display:none}
+.quiz-result.active{display:block;animation:fadeIn .5s ease}
+.result-top{display:flex;align-items:center;gap:32px;margin-bottom:28px;flex-wrap:wrap}
+.result-circle-wrap{flex-shrink:0}
+.result-circle{width:140px;height:140px;position:relative}
+.result-circle svg{transform:rotate(-90deg)}
+.result-circle circle{fill:none;stroke:rgba(255,255,255,.08);stroke-width:10}
+.result-arc{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:395;stroke-dashoffset:395;transition:stroke-dashoffset 1.5s ease .3s}
+.result-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.result-num strong{font-size:2.6rem;font-weight:800;color:#fff}
+.result-num small{color:rgba(255,255,255,.5);font-size:.72rem}
+.result-headline{flex:1;min-width:200px}
+.result-tier-badge{display:inline-block;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding:4px 14px;border-radius:20px;margin-bottom:8px}
+.result-label{font-size:1.4rem;font-weight:800;color:#fff;margin-bottom:8px;line-height:1.2}
+.result-msg{color:rgba(255,255,255,.7);font-size:.93rem;line-height:1.65}
+/* breakdown grid */
+.result-breakdown{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:22px;margin-bottom:20px}
+.breakdown-title{color:rgba(255,255,255,.45);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px}
+.breakdown-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.breakdown-row{display:flex;flex-direction:column;gap:5px}
+.breakdown-label{color:rgba(255,255,255,.6);font-size:.78rem;font-weight:600;display:flex;justify-content:space-between}
+.breakdown-label span{color:rgba(255,255,255,.4);font-weight:500}
+.breakdown-bar-bg{background:rgba(255,255,255,.08);border-radius:4px;height:6px;overflow:hidden}
+.breakdown-bar-fill{height:100%;border-radius:4px;transition:width 1s ease .5s}
+.breakdown-score-val{font-size:.8rem;font-weight:700;color:#fff;text-align:right}
+/* weak areas */
+.result-weak{margin-bottom:20px}
+.weak-title{color:rgba(255,255,255,.45);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}
+.weak-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.weak-tag{background:rgba(231,76,60,.12);border:1px solid rgba(231,76,60,.3);color:#ff8a7a;font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:20px}
+.recs-list{display:grid;gap:8px}
+.rec-item{background:rgba(255,255,255,.04);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:10px 14px;color:rgba(255,255,255,.75);font-size:.87rem;line-height:1.5}
+/* explanation */
+.result-explanation{background:rgba(93,173,226,.08);border:1px solid rgba(93,173,226,.2);border-radius:12px;padding:16px 20px;margin-bottom:24px;color:rgba(255,255,255,.68);font-size:.87rem;line-height:1.65;font-family:var(--font-serif);font-style:italic}
+/* action btns */
+.result-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.result-cta{background:var(--gold);color:var(--blue);border:none;border-radius:12px;padding:14px 28px;font-family:var(--font);font-weight:700;font-size:1rem;cursor:pointer;transition:all .25s}
+.result-cta:hover{background:var(--gold2);transform:translateY(-2px)}
+.result-retry{background:transparent;border:1.5px solid rgba(255,255,255,.2);color:rgba(255,255,255,.7);border-radius:12px;padding:13px 22px;font-family:var(--font);font-weight:600;font-size:.9rem;cursor:pointer;transition:all .2s}
+.result-retry:hover{border-color:rgba(255,255,255,.5);color:#fff}
+/* disclaimer */
+.quiz-disclaimer{text-align:center;margin-top:20px;color:rgba(255,255,255,.3);font-size:.73rem;line-height:1.5}
+
+/* ── HOW IT WORKS ─────────────────────────────────── */
+#how{background:var(--white)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;position:relative}
+.steps::before{content:'';position:absolute;top:44px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,var(--gold),var(--sky),var(--gold));opacity:.3;z-index:0}
+.step{text-align:center;padding:24px;position:relative;z-index:1}
+.step-num{width:88px;height:88px;background:var(--blue);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:2rem;position:relative;box-shadow:0 0 0 8px rgba(10,61,98,.08);transition:all .3s}
+.step:hover .step-num{background:var(--gold);transform:scale(1.08)}
+.step-num .step-n{position:absolute;top:-4px;right:-4px;width:24px;height:24px;background:var(--gold);border-radius:50%;color:var(--blue);font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step:hover .step-num .step-n{background:var(--blue);color:var(--white)}
+.step-title{font-size:1rem;font-weight:700;color:var(--blue);margin-bottom:8px}
+.step-desc{color:var(--muted);font-size:.88rem;line-height:1.6}
+
+/* ── VALUE PROP ───────────────────────────────────── */
+#value{background:var(--off)}
+.fab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.fab-card{padding:36px;border-radius:var(--radius-lg);border:1px solid var(--border);background:var(--white);position:relative;overflow:hidden}
+.fab-card:nth-child(2){background:var(--blue);border-color:var(--blue)}
+.fab-card:nth-child(2) .fab-label{color:rgba(255,255,255,.5)}
+.fab-card:nth-child(2) .fab-title{color:#fff}
+.fab-card:nth-child(2) .fab-text{color:rgba(255,255,255,.72)}
+.fab-card:nth-child(3){background:linear-gradient(135deg,#fff9e6,#fff)}
+.fab-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:10px}
+.fab-icon{font-size:2.2rem;margin-bottom:14px}
+.fab-title{font-size:1.25rem;font-weight:700;color:var(--blue);margin-bottom:10px}
+.fab-text{color:var(--muted);font-size:.93rem;line-height:1.65}
+
+/* ── TESTIMONIALS ─────────────────────────────────── */
+#testimonials{background:var(--white)}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.testi-card{background:var(--off);border-radius:var(--radius-lg);padding:28px;border:1px solid var(--border);transition:all .3s}
+.testi-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.stars{color:var(--gold);font-size:1rem;letter-spacing:2px;margin-bottom:14px}
+.testi-text{font-family:var(--font-serif);color:var(--text);font-size:.97rem;line-height:1.7;margin-bottom:18px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:.95rem;flex-shrink:0}
+.testi-name{font-weight:700;color:var(--blue);font-size:.9rem}
+.testi-loc{color:var(--muted);font-size:.78rem}
+
+/* ── PRICING ──────────────────────────────────────── */
+#pricing{background:linear-gradient(180deg,var(--off) 0%,var(--white) 100%)}
+.pricing-center{max-width:580px;margin:0 auto;text-align:center}
+.price-card{background:var(--white);border:2px solid var(--blue);border-radius:var(--radius-xl);padding:48px 40px;position:relative;box-shadow:var(--shadow-lg);margin-top:36px}
+.price-badge{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--blue);font-size:.78rem;font-weight:800;padding:6px 20px;border-radius:20px;white-space:nowrap;letter-spacing:.04em}
+.price-name{font-size:.9rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:12px}
+.price-amount{font-size:4rem;font-weight:800;color:var(--blue);letter-spacing:-.04em;line-height:1}
+.price-amount sup{font-size:1.6rem;vertical-align:top;margin-top:.5rem;margin-right:2px}
+.price-once{color:var(--muted);font-size:.88rem;margin:8px 0 28px}
+.price-list{list-style:none;text-align:left;margin-bottom:32px}
+.price-list li{display:flex;align-items:flex-start;gap:12px;padding:9px 0;border-bottom:1px solid var(--border);color:var(--text);font-size:.93rem;line-height:1.5}
+.price-list li::before{content:'✓';width:22px;height:22px;background:var(--blue);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:800;flex-shrink:0;margin-top:1px}
+.price-note{background:var(--off);border-radius:10px;padding:14px 18px;font-size:.83rem;color:var(--muted);line-height:1.6;margin-bottom:28px;text-align:left;border-left:3px solid var(--gold)}
+.price-cta{background:var(--blue);color:#fff;border:none;border-radius:12px;padding:16px 36px;font-family:var(--font);font-weight:700;font-size:1.05rem;cursor:pointer;transition:all .25s;width:100%;margin-bottom:14px}
+.price-cta:hover{background:var(--blue2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(10,61,98,.3)}
+.price-compare{font-size:.82rem;color:var(--muted)}
+.price-compare strong{color:var(--blue)}
+
+/* ── FAQ ──────────────────────────────────────────── */
+#faq{background:var(--off)}
+.faq-list{max-width:740px;margin:0 auto}
+.faq-item{background:var(--white);border-radius:var(--radius);margin-bottom:10px;border:1px solid var(--border);overflow:hidden}
+.faq-q{width:100%;background:none;border:none;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;font-family:var(--font);font-size:.98rem;font-weight:600;color:var(--blue);cursor:pointer;text-align:left;gap:12px}
+.faq-icon{font-size:1.2rem;flex-shrink:0;transition:transform .3s;color:var(--gold)}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+.faq-item.open .faq-a{max-height:300px;padding:0 24px 20px}
+.faq-a p{color:var(--muted);font-size:.93rem;line-height:1.7}
+
+/* ── CONTACT ──────────────────────────────────────── */
+#contact{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start}
+.contact-info h3{font-size:1.6rem;font-weight:800;color:var(--blue);margin-bottom:14px;letter-spacing:-.02em}
+.contact-info p{color:var(--muted);font-size:.95rem;line-height:1.7;margin-bottom:32px}
+.contact-links{display:flex;flex-direction:column;gap:14px}
+.contact-link{display:flex;align-items:center;gap:14px;text-decoration:none;padding:14px 18px;border-radius:12px;border:1px solid var(--border);transition:all .2s;background:var(--off)}
+.contact-link:hover{border-color:var(--blue);background:var(--light);transform:translateX(4px)}
+.cl-icon{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.cl-wa{background:#25D366;color:#fff}
+.cl-em{background:var(--blue);color:#fff}
+.cl-text strong{display:block;font-size:.88rem;font-weight:700;color:var(--blue)}
+.cl-text span{font-size:.8rem;color:var(--muted)}
+.contact-form{background:var(--off);border-radius:var(--radius-xl);padding:36px;border:1px solid var(--border)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.form-group{margin-bottom:0}
+.form-group.full{grid-column:1/-1}
+.form-group label{display:block;font-size:.8rem;font-weight:600;color:var(--blue);margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:#fff;border:1.5px solid var(--border);border-radius:10px;padding:12px 16px;font-family:var(--font);font-size:.92rem;color:var(--text);transition:border .2s;resize:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--blue)}
+.form-submit{width:100%;background:var(--blue);color:#fff;border:none;border-radius:12px;padding:15px;font-family:var(--font);font-weight:700;font-size:1rem;cursor:pointer;transition:all .25s;margin-top:6px}
+.form-submit:hover{background:var(--blue2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(10,61,98,.25)}
+
+/* ── TRUST ────────────────────────────────────────── */
+#trust{background:var(--blue);padding:60px 24px}
+.trust-grid{max-width:900px;margin:0 auto;display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
+.trust-badge{display:flex;flex-direction:column;align-items:center;gap:10px;color:rgba(255,255,255,.85);text-align:center}
+.tb-icon{width:60px;height:60px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.6rem}
+.tb-title{font-size:.88rem;font-weight:700;color:#fff}
+.tb-sub{font-size:.75rem;color:rgba(255,255,255,.5);max-width:100px}
+
+/* ── FOOTER ───────────────────────────────────────── */
+footer{background:#040f1a;padding:48px 24px 28px}
+.footer-inner{max-width:1180px;margin:0 auto}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:48px;margin-bottom:40px}
+.footer-brand{}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.footer-logo-icon{width:36px;height:36px;background:var(--gold);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px}
+.footer-logo-text{color:#fff;font-weight:700;font-size:1.05rem}
+.footer-logo-text span{color:var(--gold)}
+.footer-tagline{color:rgba(255,255,255,.4);font-size:.85rem;line-height:1.6;max-width:260px}
+.footer-col h4{color:rgba(255,255,255,.8);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+.footer-col a{display:block;color:rgba(255,255,255,.45);text-decoration:none;font-size:.85rem;margin-bottom:10px;transition:color .2s}
+.footer-col a:hover{color:#fff}
+.social-row{display:flex;gap:10px}
+.social-btn{width:36px;height:36px;border-radius:9px;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);font-size:.95rem;text-decoration:none;transition:all .2s}
+.social-btn:hover{background:var(--gold);color:var(--blue)}
+.footer-lang{display:flex;gap:8px;margin-top:16px}
+.fl-btn{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.6);border-radius:8px;padding:6px 14px;font-family:var(--font);font-size:.8rem;font-weight:600;cursor:pointer;transition:all .2s}
+.fl-btn.active{background:var(--gold);color:var(--blue);border-color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap;gap:12px}
+.footer-copy{color:rgba(255,255,255,.3);font-size:.78rem}
+.footer-legal{display:flex;gap:20px}
+.footer-legal a{color:rgba(255,255,255,.3);text-decoration:none;font-size:.78rem;transition:color .2s}
+.footer-legal a:hover{color:rgba(255,255,255,.7)}
+
+/* ── RESPONSIVE ───────────────────────────────────── */
+@media(max-width:900px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero-content{grid-template-columns:1fr;gap:40px}
+  .hero-card{display:none}
+  h1{font-size:2.2rem}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .steps::before{display:none}
+  .form-row{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  section{padding:64px 20px}
+  .footer-top{grid-template-columns:1fr}
+  .hero-btns{flex-direction:column}
+  .hero-btns .btn-primary,.hero-btns .btn-outline{justify-content:center}
+}
+
+/* ── ANIMATIONS ───────────────────────────────────── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{opacity:0;animation:fadeUp .7s forwards}
+.delay-1{animation-delay:.1s}.delay-2{animation-delay:.2s}.delay-3{animation-delay:.3s}.delay-4{animation-delay:.4s}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ─────────────────────────────────────────── -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="logo">
+      <div class="logo-icon">✈️</div>
+      <div class="logo-text">Viaja Fácil <span>USA</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="#services" data-nav="nav_services"></a>
+      <a href="#how" data-nav="nav_how"></a>
+      <a href="#pricing" data-nav="nav_pricing"></a>
+      <a href="#faq" data-nav="nav_faq"></a>
+      <a href="#contact" data-nav="nav_contact"></a>
+    </div>
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang-switch="es">ES</button>
+        <button class="lang-btn" data-lang-switch="en">EN</button>
+      </div>
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-nav-cta=""></button>
+    </div>
+    <button class="hamburger" id="ham" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMenu()" data-nav="nav_services"></a>
+  <a href="#how" onclick="closeMenu()" data-nav="nav_how"></a>
+  <a href="#pricing" onclick="closeMenu()" data-nav="nav_pricing"></a>
+  <a href="#faq" onclick="closeMenu()" data-nav="nav_faq"></a>
+  <a href="#contact" onclick="closeMenu()" data-nav="nav_contact"></a>
+</div>
+
+<!-- ── HERO ─────────────────────────────────────────── -->
+<section id="hero">
+  <div class="hero-bg"><div class="hero-dots"></div><div class="hero-plane">✈</div></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge fade-up" data-t="hero_badge"></div>
+      <h1 class="fade-up delay-1"><span data-t="hero_h1a"></span> <em data-t="hero_h1b"></em></h1>
+      <p class="hero-sub fade-up delay-2" data-t="hero_sub"></p>
+      <div class="hero-btns fade-up delay-3">
+        <a href="#contact" class="btn-primary" data-t="hero_btn1"></a>
+        <a href="#quiz" class="btn-outline" data-t="hero_btn2"></a>
+      </div>
+      <div class="hero-trust fade-up delay-4">
+        <div class="trust-item"><span>🔒</span><span data-t="hero_t1"></span></div>
+        <div class="trust-item"><span>🏠</span><span data-t="hero_t2"></span></div>
+        <div class="trust-item"><span>⭐</span><span data-t="hero_t3"></span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-title" data-t="hero_card_title"></div>
+      <div class="prob-display">
+        <div class="prob-circle"><svg viewBox="0 0 120 120" width="120" height="120"><circle cx="60" cy="60" r="54"/><circle class="track" cx="60" cy="60" r="54"/></svg><div class="prob-num"><strong>80%</strong><small data-t="prob_label"></small></div></div>
+        <div class="prob-label" data-t="prob_example"></div>
+      </div>
+      <div class="mini-stats">
+        <div class="mini-stat"><strong>2,400+</strong><small data-t="stat1"></small></div>
+        <div class="mini-stat"><strong>94%</strong><small data-t="stat2"></small></div>
+        <div class="mini-stat"><strong>$199</strong><small data-t="stat3"></small></div>
+        <div class="mini-stat"><strong>100%</strong><small data-t="stat4"></small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ─────────────────────────────────────── -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-label" data-t="srv_label"></div>
+      <h2 class="section-title" data-t="srv_title"></h2>
+      <p class="section-sub" data-t="srv_sub"></p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon">📋</div><div class="service-title" data-t="s1_title"></div><div class="service-desc" data-t="s1_desc"></div></div>
+      <div class="service-card"><div class="service-icon">🎯</div><div class="service-title" data-t="s2_title"></div><div class="service-desc" data-t="s2_desc"></div></div>
+      <div class="service-card"><div class="service-icon">🗣️</div><div class="service-title" data-t="s3_title"></div><div class="service-desc" data-t="s3_desc"></div></div>
+      <div class="service-card"><div class="service-icon">🤝</div><div class="service-title" data-t="s4_title"></div><div class="service-desc" data-t="s4_desc"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── QUIZ ──────────────────────────────────────────── -->
+<section id="quiz">
+  <div class="quiz-inner">
+    <div class="quiz-card">
+      <div class="quiz-header">
+        <div class="quiz-badge" data-t="quiz_badge"></div>
+        <h2 class="quiz-title" data-t="quiz_title"></h2>
+        <p class="quiz-sub" data-t="quiz_sub"></p>
+      </div>
+      <div class="quiz-progress-wrap">
+        <div class="quiz-progress-meta">
+          <span class="quiz-step-label" id="quizStepLabel">—</span>
+          <span class="quiz-step-frac" id="quizStepFrac">1 / 6</span>
+        </div>
+        <div class="quiz-progress"><div class="quiz-bar" id="quizBar"></div></div>
+      </div>
+      <div id="quizSteps"></div>
+      <div class="quiz-result" id="quizResult">
+        <div class="result-top">
+          <div class="result-circle-wrap">
+            <div class="result-circle">
+              <svg viewBox="0 0 140 140" width="140" height="140">
+                <circle cx="70" cy="70" r="63"/>
+                <circle class="result-arc" id="resultArc" cx="70" cy="70" r="63"/>
+              </svg>
+              <div class="result-num"><strong id="resultPct">--</strong><small>/ 100</small></div>
+            </div>
+          </div>
+          <div class="result-headline">
+            <div class="result-tier-badge" id="resultTierBadge"></div>
+            <div class="result-label" id="resultLabel"></div>
+            <p class="result-msg" id="resultMsg"></p>
+          </div>
+        </div>
+        <div class="result-breakdown">
+          <div class="breakdown-title" id="bdTitle"></div>
+          <div class="breakdown-grid" id="breakdownGrid"></div>
+        </div>
+        <div class="result-weak" id="weakSection" style="display:none">
+          <div class="weak-title" id="weakTitle"></div>
+          <div class="weak-tags" id="weakTags"></div>
+          <div class="recs-list" id="recsList"></div>
+        </div>
+        <div class="result-explanation" id="resultExplanation"></div>
+        <div class="result-actions">
+          <button class="result-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-t="result_cta"></button>
+          <button class="result-retry" onclick="resetQuiz()" data-t="result_retry"></button>
+        </div>
+        <p class="quiz-disclaimer" id="quizDisclaimer"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ─────────────────────────────────── -->
+<section id="how">
+  <div class="section-inner">
+    <div class="section-header" style="text-align:center">
+      <div class="section-label" data-t="how_label"></div>
+      <h2 class="section-title" data-t="how_title"></h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="step-num">📝<div class="step-n">1</div></div><div class="step-title" data-t="st1_t"></div><div class="step-desc" data-t="st1_d"></div></div>
+      <div class="step"><div class="step-num">🔍<div class="step-n">2</div></div><div class="step-title" data-t="st2_t"></div><div class="step-desc" data-t="st2_d"></div></div>
+      <div class="step"><div class="step-num">🛂<div class="step-n">3</div></div><div class="step-title" data-t="st3_t"></div><div class="step-desc" data-t="st3_d"></div></div>
+      <div class="step"><div class="step-num">🎉<div class="step-n">4</div></div><div class="step-title" data-t="st4_t"></div><div class="step-desc" data-t="st4_d"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── VALUE PROP ───────────────────────────────────── -->
+<section id="value">
+  <div class="section-inner">
+    <div class="section-header"><div class="section-label" data-t="val_label"></div><h2 class="section-title" data-t="val_title"></h2></div>
+    <div class="fab-grid">
+      <div class="fab-card"><div class="fab-label" data-t="fab1_label"></div><div class="fab-icon">🤖</div><div class="fab-title" data-t="fab1_t"></div><p class="fab-text" data-t="fab1_d"></p></div>
+      <div class="fab-card"><div class="fab-label" data-t="fab2_label"></div><div class="fab-icon">📊</div><div class="fab-title" data-t="fab2_t"></div><p class="fab-text" data-t="fab2_d"></p></div>
+      <div class="fab-card"><div class="fab-label" data-t="fab3_label"></div><div class="fab-icon">💰</div><div class="fab-title" data-t="fab3_t"></div><p class="fab-text" data-t="fab3_d"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ─────────────────────────────────── -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="section-header"><div class="section-label" data-t="test_label"></div><h2 class="section-title" data-t="test_title"></h2></div>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text" data-t="t1_text"></p><div class="testi-author"><div class="testi-avatar">MR</div><div><div class="testi-name">María R.</div><div class="testi-loc">🇬🇹 Guatemala</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text" data-t="t2_text"></p><div class="testi-author"><div class="testi-avatar">JL</div><div><div class="testi-name">Jorge L.</div><div class="testi-loc">🇸🇻 El Salvador</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text" data-t="t3_text"></p><div class="testi-author"><div class="testi-avatar">AC</div><div><div class="testi-name">Ana C.</div><div class="testi-loc">🇲🇽 México</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text" data-t="t4_text"></p><div class="testi-author"><div class="testi-avatar">DM</div><div><div class="testi-name">Diego M.</div><div class="testi-loc">🇨🇴 Colombia</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text" data-t="t5_text"></p><div class="testi-author"><div class="testi-avatar">LP</div><div><div class="testi-name">Lucía P.</div><div class="testi-loc">🇵🇪 Perú</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRICING ──────────────────────────────────────── -->
+<section id="pricing">
+  <div class="section-inner">
+    <div class="pricing-center">
+      <div class="section-label" style="display:inline-block" data-t="price_label"></div>
+      <h2 class="section-title" data-t="price_title"></h2>
+      <p class="section-sub" data-t="price_sub"></p>
+      <div class="price-card">
+        <div class="price-badge" data-t="price_badge"></div>
+        <div class="price-name" data-t="price_plan"></div>
+        <div class="price-amount"><sup>$</sup>199</div>
+        <div class="price-once" data-t="price_once"></div>
+        <ul class="price-list" id="priceList"></ul>
+        <div class="price-note" data-t="price_note"></div>
+        <button class="price-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-t="price_cta"></button>
+        <div class="price-compare" data-t="price_compare"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ──────────────────────────────────────────── -->
+<section id="faq">
+  <div class="section-inner">
+    <div class="section-header" style="text-align:center"><div class="section-label" data-t="faq_label"></div><h2 class="section-title" data-t="faq_title"></h2></div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ── CONTACT ──────────────────────────────────────── -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-label" data-t="ct_label"></div>
+        <h2 data-t="ct_title" style="font-size:1.9rem;font-weight:800;color:var(--blue);margin:12px 0;letter-spacing:-.02em"></h2>
+        <p data-t="ct_sub"></p>
+        <div class="contact-links">
+          <a href="https://wa.me/50375663650?text=Hola%2C%20me%20interesa%20informaci%C3%B3n%20sobre%20la%20visa%20americana." class="contact-link" target="_blank" rel="noopener">
+            <div class="cl-icon cl-wa">💬</div>
+            <div class="cl-text"><strong data-t="wa_title"></strong><span data-t="wa_sub"></span></div>
+          </a>
+          <a href="mailto:info@viajafacilusa.com" class="contact-link">
+            <div class="cl-icon cl-em">✉️</div>
+            <div class="cl-text"><strong>info@viajafacilusa.com</strong><span data-t="em_sub"></span></div>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3 style="font-size:1.1rem;font-weight:700;color:var(--blue);margin-bottom:22px" data-t="form_title"></h3>
+        <div class="form-row">
+          <div class="form-group"><label data-t="f_name"></label><input type="text"></div>
+          <div class="form-group"><label data-t="f_country"></label><select><option data-t="f_sel"></option><option>El Salvador</option><option>Guatemala</option><option>Honduras</option><option>México</option><option>Colombia</option><option>Perú</option><option>Otro / Other</option></select></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Email</label><input type="email" placeholder="correo@email.com"></div>
+          <div class="form-group"><label>WhatsApp</label><input type="tel" placeholder="+503 0000 0000"></div>
+        </div>
+        <div class="form-group full" style="margin-bottom:14px"><label data-t="f_visa"></label>
+          <select id="visaType"><option data-t="f_sel"></option><option>B1/B2 – Turismo / Tourism</option><option>F1 – Estudiante / Student</option><option>J1 – Intercambio / Exchange</option><option>Otro / Other</option></select>
+        </div>
+        <div class="form-group full" style="margin-bottom:14px"><label data-t="f_msg"></label><textarea rows="3"></textarea></div>
+        <button class="form-submit" data-t="f_send"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUST ────────────────────────────────────────── -->
+<section id="trust">
+  <div class="trust-grid">
+    <div class="trust-badge"><div class="tb-icon">🔐</div><div class="tb-title" data-t="tb1_t"></div><div class="tb-sub" data-t="tb1_s"></div></div>
+    <div class="trust-badge"><div class="tb-icon">🛡️</div><div class="tb-title" data-t="tb2_t"></div><div class="tb-sub" data-t="tb2_s"></div></div>
+    <div class="trust-badge"><div class="tb-icon">👨‍💼</div><div class="tb-title" data-t="tb3_t"></div><div class="tb-sub" data-t="tb3_s"></div></div>
+    <div class="trust-badge"><div class="tb-icon">🌎</div><div class="tb-title" data-t="tb4_t"></div><div class="tb-sub" data-t="tb4_s"></div></div>
+    <div class="trust-badge"><div class="tb-icon">⚡</div><div class="tb-title" data-t="tb5_t"></div><div class="tb-sub" data-t="tb5_s"></div></div>
+  </div>
+</section>
+
+<!-- ── FOOTER ───────────────────────────────────────── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="footer-logo-icon">✈️</div><div class="footer-logo-text">Viaja Fácil <span>USA</span></div></div>
+        <p class="footer-tagline" data-t="footer_tag"></p>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="fc1_h"></h4>
+        <a href="#hero" data-t="fc1_1"></a>
+        <a href="#services" data-t="fc1_2"></a>
+        <a href="#how" data-t="fc1_3"></a>
+        <a href="#pricing" data-t="fc1_4"></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="fc2_h"></h4>
+        <a href="#faq" data-t="fc2_1"></a>
+        <a href="#contact" data-t="fc2_2"></a>
+        <a href="#quiz" data-t="fc2_3"></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="fc3_h"></h4>
+        <div class="social-row">
+          <a class="social-btn" href="#" title="Facebook">f</a>
+          <a class="social-btn" href="#" title="Instagram">📸</a>
+          <a class="social-btn" href="#" title="TikTok">♪</a>
+          <a class="social-btn" href="#" title="YouTube">▶</a>
+        </div>
+        <div class="footer-lang" style="margin-top:20px">
+          <button class="fl-btn active" data-lang-switch="es">🇸🇻 ES</button>
+          <button class="fl-btn" data-lang-switch="en">🇺🇸 EN</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Viaja Fácil USA. <span data-t="f_rights"></span></div>
+      <div class="footer-legal"><a href="#" data-t="f_privacy"></a><a href="#" data-t="f_terms"></a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ══════════════════════════════════════════════
+// TRANSLATIONS
+// ══════════════════════════════════════════════
+const T = {
+  es: {
+    meta_title:"Viaja Fácil USA – Ayuda con tu Visa Americana | DS-160 Assistance",
+    meta_desc:"Obtén tu visa a Estados Unidos con asistencia experta. Sistema de evaluación inteligente, formulario DS-160, preparación para entrevista. Visa USA ayuda online.",
+    // Nav
+    nav_services:"Servicios",nav_how:"Cómo funciona",nav_pricing:"Precios",nav_faq:"FAQ",nav_contact:"Contacto",
+    nav_cta:"Empezar ahora",
+    // Hero
+    hero_badge:"VISA USA AYUDA · DS-160 ASSISTANCE",
+    hero_h1a:"Tu visa a Estados Unidos,",hero_h1b:"más fácil y segura.",
+    hero_sub:"Asistencia experta paso a paso desde tu casa. Sistema inteligente que evalúa tus probabilidades de aprobación antes de que apliques.",
+    hero_btn1:"✈ Comenzar ahora",hero_btn2:"📊 Evaluar mi caso",
+    hero_t1:"Proceso 100% seguro",hero_t2:"Desde tu hogar",hero_t3:"Alta tasa de éxito",
+    hero_card_title:"TU PROBABILIDAD DE APROBACIÓN",prob_label:"probabilidad",prob_example:"Ejemplo — caso típico",
+    stat1:"Clientes atendidos",stat2:"Tasa de aprobación",stat3:"Precio único",stat4:"Desde casa",
+    // Services
+    srv_label:"NUESTROS SERVICIOS",srv_title:"Todo lo que necesitas para tu visa",srv_sub:"Te acompañamos en cada paso del proceso, desde la evaluación inicial hasta el día de tu entrevista.",
+    s1_title:"Asistencia con formulario DS-160",s1_desc:"Te ayudamos a completar correctamente el formulario DS-160, el más importante de tu solicitud de visa. Sin errores, sin estrés.",
+    s2_title:"Análisis de probabilidad de aprobación",s2_desc:"Nuestro sistema inteligente evalúa tu perfil y te da un estimado real de tus chances de obtener la visa antes de pagar tasas.",
+    s3_title:"Preparación para entrevista",s3_desc:"Simulamos tu entrevista consular, repasamos las preguntas más frecuentes y te damos estrategias para responder con seguridad.",
+    s4_title:"Soporte remoto completo",s4_desc:"Todo el proceso desde tu casa, sin filas, sin traslados. Te acompañamos por WhatsApp, videollamada o correo hasta el final.",
+    // Quiz
+    quiz_badge:"🎯 EVALUACIÓN INTELIGENTE",quiz_title:"¿Cuál es tu probabilidad de obtener la visa?",quiz_sub:"Responde 4 preguntas rápidas y te damos tu estimado personalizado.",
+    q1_text:"¿Cuál es tu situación laboral actual?",q1_a1:"Empleado formal con contrato",q1_a2:"Independiente / negocio propio",q1_a3:"Desempleado o sin ingresos fijos",
+    q2_text:"¿Has viajado a Estados Unidos o países desarrollados antes?",q2_a1:"Sí, tengo historial de viajes",q2_a2:"He viajado a otros países, no a EE.UU.",q2_a3:"No tengo historial de viajes internacionales",
+    q3_text:"¿Tienes vínculos fuertes en tu país de origen?",q3_a1:"Sí: familia, propiedad, trabajo estable",q3_a2:"Algunos vínculos, pero no todos sólidos",q3_a3:"Pocos o ningún vínculo comprobable",
+    q4_text:"¿Tienes fondos suficientes para tu viaje?",q4_a1:"Sí, tengo cuentas bancarias con respaldo",q4_a2:"Tengo algo, pero podría ser insuficiente",q4_a3:"No tengo respaldo financiero claro",
+    q_next:"Siguiente →",q_back:"← Atrás",q_calc:"Ver mi resultado",
+    result_cta:"Quiero mi visa ahora →",result_retry:"Volver a evaluar",
+    // How
+    how_label:"PROCESO SIMPLE",how_title:"¿Cómo funciona Viaja Fácil USA?",
+    st1_t:"Llena el formulario inicial",st1_d:"Completa nuestro formulario en línea con tu información básica. Son solo 5 minutos.",
+    st2_t:"Recibe tu evaluación",st2_d:"Nuestro sistema analiza tu perfil y te enviamos tu probabilidad de aprobación.",
+    st3_t:"Preparamos tu aplicación",st3_d:"Completamos tu DS-160, preparamos tus documentos y simulamos tu entrevista.",
+    st4_t:"Vas a tu entrevista seguro",st4_d:"El día de la cita, vas con confianza. Nosotros te preparamos para ese momento.",
+    // Value
+    val_label:"¿POR QUÉ ELEGIRNOS?",val_title:"La ventaja Viaja Fácil USA",
+    fab1_label:"CARACTERÍSTICA",fab1_t:"Sistema inteligente de evaluación",fab1_d:"Antes de gastar en tasas consulares, sabes qué probabilidad real tienes de ser aprobado. Tecnología que trabaja para ti.",
+    fab2_label:"VENTAJA",fab2_t:"Conoce tus chances antes de aplicar",fab2_d:"Evita el riesgo de invertir tiempo y dinero en una aplicación con pocas posibilidades. Decisiones informadas.",
+    fab3_label:"BENEFICIO",fab3_t:"Ahorra dinero, evita el rechazo",fab3_d:"A $199 pago único, somos la opción más económica del mercado. Sin costos ocultos, sin sorpresas.",
+    // Testimonials
+    test_label:"TESTIMONIOS",test_title:"Lo que dicen nuestros clientes",
+    t1_text:'"Nunca pensé que podría hacer todo esto desde casa. En una semana tenía mi DS-160 lista y me prepararon perfecto para la entrevista. ¡Me aprobaron!"',
+    t2_text:'"Me habían negado la visa antes. Viaja Fácil USA analizó mi caso, me explicó qué cambiar y la segunda vez salí con mi visa. Excelente servicio."',
+    t3_text:'"Muy profesionales y rápidos. El precio es muchísimo menor al de otras agencias y la atención fue personalizada. Los recomiendo al 100%."',
+    t4_text:'"Como estudiante no tenía mucho dinero. $199 por toda la asistencia es increíble. Me ayudaron con el F-1 y todo salió perfecto."',
+    t5_text:'"La evaluación previa me dio tranquilidad. Saber que tenía 85% de probabilidad antes de pagar la tasa fue un gran alivio. Apply for US visa online — ¡funciona!"',
+    // Pricing
+    price_label:"PRECIO TRANSPARENTE",price_title:"Un solo pago, proceso completo",price_sub:"Sin costos ocultos, sin mensualidades. Pagas una vez y te acompañamos hasta tu entrevista.",
+    price_badge:"✦ MÁS ECONÓMICO QUE LA COMPETENCIA",price_plan:"PAQUETE COMPLETO",price_once:"pago único · one-time payment",
+    price_items:["Evaluación de probabilidad de aprobación","Asistencia completa con formulario DS-160","Revisión de documentos requeridos","Preparación y simulación de entrevista consular","Soporte por WhatsApp hasta el día de la cita","Guía paso a paso 100% remota desde tu hogar","Instrucciones para fotos DS-160 requeridas"],
+    price_note:"📌 La tasa consular y el costo de fotos se pagan por separado directamente ante la Embajada de EE.UU. y en tu fotografía local.",
+    price_cta:"Comenzar mi proceso →",price_compare:"Agencias tradicionales cobran <strong>$400–$800+</strong>. Nosotros: $199.",
+    // FAQ
+    faq_label:"PREGUNTAS FRECUENTES",faq_title:"Todo lo que necesitas saber",
+    faq_items:[
+      {q:"¿Necesito salir de mi casa?",a:"No. Todo el proceso es 100% remoto. Te atendemos por WhatsApp, videollamada o correo electrónico desde donde estés en Latinoamérica."},
+      {q:"¿Qué pasa si me niegan la visa?",a:"Nuestra evaluación previa reduce significativamente ese riesgo. Si tu caso tiene baja probabilidad, te lo decimos antes de que inviertas en tasas consulares. No podemos garantizar aprobación, pero sí maximizar tus chances."},
+      {q:"¿Qué tan preciso es el sistema de evaluación?",a:"Nuestro sistema analiza los criterios más importantes que utilizan los consulados. Es una herramienta orientativa basada en casos reales, con una precisión del 80-85%."},
+      {q:"¿Esto es legal?",a:"Sí, totalmente. Somos un servicio de asistencia y orientación para el llenado de formularios. No somos abogados, pero brindamos guía informativa y apoyo documental. El DS-160 es un formulario público y ayudar a completarlo es completamente legal."},
+      {q:"¿Cuánto tiempo tarda el proceso?",a:"Normalmente entre 3 a 7 días hábiles para tener tu DS-160 lista y documentos preparados. La fecha de entrevista depende de la disponibilidad del consulado en tu país."}
+    ],
+    // Contact
+    ct_label:"CONTÁCTANOS",ct_title:"Empieza hoy — tu visa te espera",ct_sub:"Escríbenos por WhatsApp o llena el formulario y uno de nuestros asesores te contactará en menos de 24 horas.",
+    wa_title:"WhatsApp · +503 7566 3650",wa_sub:"Respuesta en menos de 1 hora",em_sub:"Escríbenos cuando quieras",
+    form_title:"Formulario de contacto",f_name:"Nombre completo",f_country:"País",f_sel:"Seleccionar...",f_visa:"Tipo de visa",f_msg:"¿En qué podemos ayudarte?",f_send:"Enviar mensaje →",
+    // Trust
+    tb1_t:"Proceso seguro",tb1_s:"Datos protegidos",tb2_t:"Datos protegidos",tb2_s:"Máxima confidencialidad",tb3_t:"Asesores expertos",tb3_s:"Experiencia real",tb4_t:"Cobertura regional",tb4_s:"Toda Latinoamérica",tb5_t:"Respuesta rápida",tb5_s:"En menos de 1 hora",
+    // Footer
+    footer_tag:"Asistencia de visa americana para toda Latinoamérica. Proceso simple, precio justo.",
+    fc1_h:"Navegación",fc1_1:"Inicio",fc1_2:"Servicios",fc1_3:"Cómo funciona",fc1_4:"Precios",
+    fc2_h:"Soporte",fc2_1:"Preguntas Frecuentes",fc2_2:"Contacto",fc2_3:"Evaluar mi caso",
+    fc3_h:"Síguenos",f_rights:"Todos los derechos reservados.",f_privacy:"Privacidad",f_terms:"Términos",
+    // Result labels
+    r_high_label:"¡Alta probabilidad!",r_high_msg:"Tu perfil muestra señales muy positivas. ¡Estás en una excelente posición para aplicar! Te recomendamos comenzar tu proceso ahora con nuestra guía experta.",
+    r_med_label:"Probabilidad media",r_med_msg:"Tienes buenas posibilidades, pero hay áreas que podemos fortalecer. Con nuestra preparación estratégica, aumentaremos tus chances significativamente.",
+    r_low_label:"Necesitas preparación",r_low_msg:"No te desanimes. Nuestros asesores pueden ayudarte a identificar y fortalecer los puntos débiles de tu caso antes de aplicar.",
+    // ── SCORING ENGINE v2 TRANSLATIONS (ES) ────────────────
+    quiz_sub:"Responde 6 preguntas y recibe tu evaluación personalizada con puntuación ponderada.",
+    quiz_complete:"COMPLETO",
+    quiz_disclaimer:"⚠ Esta evaluación es orientativa y no garantiza un resultado de visa. Los criterios consulares finales pueden variar.",
+    res_breakdown_title:"Desglose de Puntaje",
+    res_weak_title:"Áreas a Fortalecer",
+    result_cta:"Quiero mi visa ahora →",result_retry:"Volver a evaluar",
+    q_next:"Siguiente →",q_back:"← Atrás",q_calc:"Ver mi resultado",
+    catNames:{
+      purpose:"Propósito de Viaje",
+      employment:"Estabilidad Laboral",
+      financial:"Capacidad Financiera",
+      travelHistory:"Historial de Viajes",
+      ties:"Vínculos con tu País",
+      refusals:"Negativas de Visa"
+    },
+    tiers:{
+      very_high:{ label:"⭐ MUY ALTA PROBABILIDAD", headline:"Candidato muy fuerte", msg:"Tu perfil muestra señales muy sólidas. Estás en una excelente posición para aplicar. ¡Inicia tu proceso ahora!" },
+      high:     { label:"✅ ALTA PROBABILIDAD",     headline:"Buen candidato",        msg:"Tienes un perfil sólido con riesgos menores. Con preparación adecuada, tus probabilidades son muy favorables." },
+      moderate: { label:"⚠ PROBABILIDAD MODERADA", headline:"Necesitas preparación", msg:"Tienes posibilidades reales, pero hay áreas clave que fortalecer. Nuestros asesores pueden marcar la diferencia." },
+      low:      { label:"🔶 PROBABILIDAD BAJA",     headline:"Alto riesgo de rechazo", msg:"Tu caso necesita trabajo antes de aplicar. Te recomendamos nuestra asesoría estratégica para mejorar tu perfil." },
+      very_low: { label:"🔴 PROBABILIDAD MUY BAJA", headline:"Muy probable rechazo",   msg:"No apliques todavía. Nuestros expertos pueden ayudarte a construir un caso más sólido a largo plazo." }
+    },
+    recs:{
+      purpose:[
+        "Prepara un itinerario detallado con fechas, alojamiento y actividades específicas.",
+        "Si tienes una carta de invitación, evento o carta de admisión, tenla lista para presentar."
+      ],
+      employment:[
+        "Obtén una carta de empleo oficial con salario, cargo y antigüedad.",
+        "Si eres independiente, reúne declaraciones de renta, contratos activos y estados de cuenta."
+      ],
+      financial:[
+        "Presenta estados de cuenta de los últimos 6 meses mostrando movimientos regulares.",
+        "Si tienes patrocinador, incluye carta de patrocinio con pruebas de capacidad financiera del patrocinador."
+      ],
+      travelHistory:[
+        "Considera viajar primero a países Schengen o Canadá para construir historial de viajes.",
+        "Si tuviste overstays o violaciones previas, prepara una explicación escrita detallada."
+      ],
+      ties:[
+        "Documenta tus vínculos: contrato laboral vigente, escrituras de propiedad, actas de nacimiento de hijos.",
+        "Una carta de tu empleador confirmando tu regreso programado puede ser muy efectiva."
+      ],
+      refusals:[
+        "Analiza la razón exacta de la negativa anterior antes de volver a aplicar.",
+        "Presenta evidencia nueva y concreta que resuelva la razón documentada del rechazo."
+      ]
+    },
+    explanation_template:"Tu puntuación de {score}/100 te coloca en el nivel '{tier_label}'. Tu categoría más fuerte es '{strongest_cat}' ({strongest_score}/100), lo cual es positivo para tu caso. Sin embargo, tu área con mayor impacto negativo es '{weakest_cat}' ({weakest_score}/100).",
+    explanation_no_weak:"¡Felicidades! No tienes áreas débiles significativas. Tu perfil es muy sólido.",
+    questions:[
+      {
+        text:"¿Qué tan claro y creíble es tu motivo de viaje?",
+        answers:[
+          "Propósito específico y documentado (conferencia, admisión escolar, itinerario completo)",
+          "Propósito general claro (turismo con plan básico)",
+          "Propósito vago (ej: 'solo a visitar')",
+          "Propósito poco claro o inconsistente"
+        ]
+      },
+      {
+        text:"¿Cuál es tu situación laboral o de ingresos actual?",
+        answers:[
+          "Empleo/negocio estable (12+ meses, prueba de ingresos formales)",
+          "Empleado recientemente o estabilidad moderada",
+          "Ingresos informales o inconsistentes",
+          "Desempleado, sin ingresos estables"
+        ]
+      },
+      {
+        text:"¿Puedes cubrir tus gastos de viaje de forma independiente?",
+        answers:[
+          "Totalmente autofinanciado con sólido historial bancario",
+          "Parcialmente autofinanciado con apoyo de patrocinador",
+          "Totalmente patrocinado, finanzas personales débiles",
+          "Sin pruebas claras de financiamiento"
+        ]
+      },
+      {
+        text:"¿Cuál es tu experiencia en viajes internacionales?",
+        answers:[
+          "Múltiples visas (Schengen, UK, USA, etc.) con cumplimiento total",
+          "Algún historial de viajes, sin violaciones",
+          "Viajes mínimos (pocas o ninguna visa)",
+          "Overstays previos, rechazos o violaciones"
+        ]
+      },
+      {
+        text:"¿Qué tan fuertes son tus vínculos con tu país de origen?",
+        answers:[
+          "Vínculos fuertes (empleo estable, familia, propiedad, estudios activos)",
+          "Vínculos moderados (empleo O compromiso familiar)",
+          "Vínculos débiles (compromisos limitados demostrables)",
+          "Vínculos muy débiles o inexistentes"
+        ]
+      },
+      {
+        text:"¿Alguna vez te han negado una visa?",
+        answers:[
+          "Sin negativas — historial limpio",
+          "Una negativa, bien explicada con nueva evidencia",
+          "Múltiples negativas",
+          "Negativas frecuentes o declaraciones falsas registradas"
+        ]
+      }
+    ]
+  },
+  en: {
+    meta_title:"Viaja Fácil USA – U.S. Visa Help | DS-160 Assistance Online",
+    meta_desc:"Get your U.S. visa with expert assistance from home. Smart screening system, DS-160 form help, interview prep. Apply for US visa online.",
+    nav_services:"Services",nav_how:"How It Works",nav_pricing:"Pricing",nav_faq:"FAQ",nav_contact:"Contact",
+    nav_cta:"Get Started",
+    hero_badge:"VISA USA HELP · DS-160 ASSISTANCE",
+    hero_h1a:"Your U.S. visa,",hero_h1b:"made simple and secure.",
+    hero_sub:"Expert step-by-step guidance from home. Smart system that evaluates your approval probability before you apply.",
+    hero_btn1:"✈ Get Started",hero_btn2:"📊 Check My Eligibility",
+    hero_t1:"100% secure process",hero_t2:"From your home",hero_t3:"High success rate",
+    hero_card_title:"YOUR APPROVAL PROBABILITY",prob_label:"probability",prob_example:"Example — typical case",
+    stat1:"Clients served",stat2:"Approval rate",stat3:"One-time price",stat4:"Remote process",
+    srv_label:"OUR SERVICES",srv_title:"Everything you need for your visa",srv_sub:"We guide you through every step, from initial screening to your embassy interview day.",
+    s1_title:"DS-160 Form Assistance",s1_desc:"We help you correctly complete the DS-160 form — the most critical part of your visa application. No errors, no stress.",
+    s2_title:"Approval Probability Analysis",s2_desc:"Our smart system evaluates your profile and gives you a real estimate of your approval chances before paying consular fees.",
+    s3_title:"Interview Preparation",s3_desc:"We simulate your consular interview, review the most common questions, and give you strategies to answer with confidence.",
+    s4_title:"Full Remote Support",s4_desc:"Entire process from home — no lines, no travel. We support you via WhatsApp, video call, or email until the very end.",
+    quiz_badge:"🎯 SMART SCREENING",quiz_title:"What's your visa approval probability?",quiz_sub:"Answer 4 quick questions and get your personalized estimate.",
+    q1_text:"What is your current employment situation?",q1_a1:"Formally employed with contract",q1_a2:"Self-employed / own business",q1_a3:"Unemployed or no fixed income",
+    q2_text:"Have you traveled to the U.S. or developed countries before?",q2_a1:"Yes, I have travel history",q2_a2:"I've traveled to other countries, not the U.S.",q2_a3:"No international travel history",
+    q3_text:"Do you have strong ties to your home country?",q3_a1:"Yes: family, property, stable job",q3_a2:"Some ties, but not all solid",q3_a3:"Few or no provable ties",
+    q4_text:"Do you have sufficient funds for your trip?",q4_a1:"Yes, I have bank accounts with savings",q4_a2:"I have some, but it may be insufficient",q4_a3:"No clear financial backing",
+    q_next:"Next →",q_back:"← Back",q_calc:"See my result",
+    result_cta:"I want my visa now →",result_retry:"Retake assessment",
+    how_label:"SIMPLE PROCESS",how_title:"How does Viaja Fácil USA work?",
+    st1_t:"Fill out initial form",st1_d:"Complete our online form with your basic info. It takes just 5 minutes.",
+    st2_t:"Receive your evaluation",st2_d:"Our system analyzes your profile and sends you your approval probability.",
+    st3_t:"We prepare your application",st3_d:"We complete your DS-160, prepare your documents, and simulate your interview.",
+    st4_t:"Attend your interview confidently",st4_d:"On appointment day, you walk in prepared and confident. We got you ready.",
+    val_label:"WHY CHOOSE US?",val_title:"The Viaja Fácil USA Advantage",
+    fab1_label:"FEATURE",fab1_t:"Smart visa screening system",fab1_d:"Before spending on consular fees, you know your real chances of approval. Technology working for you.",
+    fab2_label:"ADVANTAGE",fab2_t:"Know your chances before applying",fab2_d:"Avoid risking time and money on a low-chance application. Make informed decisions.",
+    fab3_label:"BENEFIT",fab3_t:"Save money, avoid rejection",fab3_d:"At $199 one-time, we're the most affordable option in the market. No hidden fees, no surprises.",
+    test_label:"TESTIMONIALS",test_title:"What our clients say",
+    t1_text:'"I never thought I could do all this from home. In one week my DS-160 was ready and they prepared me perfectly for the interview. I got approved!"',
+    t2_text:'"I had been denied before. Viaja Fácil USA analyzed my case, explained what to change, and the second time I left with my visa. Excellent service."',
+    t3_text:'"Very professional and fast. The price is much lower than other agencies and the service was personalized. I recommend them 100%."',
+    t4_text:'"As a student I didn\'t have much money. $199 for all the assistance is incredible. They helped me with the F-1 and everything went perfectly."',
+    t5_text:'"The pre-evaluation gave me peace of mind. Knowing I had 85% probability before paying the fee was a huge relief. Apply for US visa online — it works!"',
+    price_label:"TRANSPARENT PRICING",price_title:"One payment, full process",price_sub:"No hidden fees, no monthly charges. Pay once and we guide you through to your interview.",
+    price_badge:"✦ MORE AFFORDABLE THAN COMPETITORS",price_plan:"COMPLETE PACKAGE",price_once:"one-time payment",
+    price_items:["Visa approval probability evaluation","Full DS-160 form assistance","Required document review","Interview preparation & mock consular interview","WhatsApp support until appointment day","Step-by-step 100% remote guidance from home","Instructions for required DS-160 photos"],
+    price_note:"📌 Consular fee and photo costs are paid separately directly to the U.S. Embassy and at your local photo studio.",
+    price_cta:"Start my process →",price_compare:"Traditional agencies charge <strong>$400–$800+</strong>. We charge: $199.",
+    faq_label:"FREQUENTLY ASKED QUESTIONS",faq_title:"Everything you need to know",
+    faq_items:[
+      {q:"Do I need to leave my home?",a:"No. The entire process is 100% remote. We assist you via WhatsApp, video call, or email from anywhere in Latin America."},
+      {q:"What if my visa is denied?",a:"Our pre-screening significantly reduces that risk. If your case has low probability, we tell you before you invest in consular fees. We can't guarantee approval, but we maximize your chances."},
+      {q:"How accurate is the screening system?",a:"Our system analyzes the most important criteria used by consulates. It's a guidance tool based on real cases, with 80-85% accuracy."},
+      {q:"Is this legal?",a:"Yes, completely. We are an assistance and guidance service for form completion. We are not lawyers, but we provide informational guidance and document support. The DS-160 is a public form and helping complete it is entirely legal."},
+      {q:"How long does the process take?",a:"Typically 3-7 business days to have your DS-160 ready and documents prepared. The interview date depends on consulate availability in your country."}
+    ],
+    ct_label:"CONTACT US",ct_title:"Start today — your visa awaits",ct_sub:"Message us on WhatsApp or fill out the form and an advisor will contact you within 24 hours.",
+    wa_title:"WhatsApp · +503 7566 3650",wa_sub:"Response in less than 1 hour",em_sub:"Email us anytime",
+    form_title:"Contact form",f_name:"Full name",f_country:"Country",f_sel:"Select...",f_visa:"Visa type",f_msg:"How can we help you?",f_send:"Send message →",
+    tb1_t:"Secure process",tb1_s:"Protected data",tb2_t:"Data protection",tb2_s:"Full confidentiality",tb3_t:"Expert advisors",tb3_s:"Real experience",tb4_t:"Regional coverage",tb4_s:"All Latin America",tb5_t:"Fast response",tb5_s:"Within 1 hour",
+    footer_tag:"U.S. visa assistance for all of Latin America. Simple process, fair price.",
+    fc1_h:"Navigation",fc1_1:"Home",fc1_2:"Services",fc1_3:"How It Works",fc1_4:"Pricing",
+    fc2_h:"Support",fc2_1:"FAQ",fc2_2:"Contact",fc2_3:"Check My Eligibility",
+    fc3_h:"Follow Us",f_rights:"All rights reserved.",f_privacy:"Privacy",f_terms:"Terms",
+    r_high_label:"High probability!",r_high_msg:"Your profile shows very positive signals. You're in an excellent position to apply! We recommend starting your process now with our expert guidance.",
+    r_med_label:"Medium probability",r_med_msg:"You have good chances, but there are areas we can strengthen. With our strategic preparation, we'll increase your odds significantly.",
+    r_low_label:"Preparation needed",r_low_msg:"Don't be discouraged. Our advisors can help you identify and strengthen the weak points in your case before applying.",
+    // ── SCORING ENGINE v2 TRANSLATIONS (EN) ────────────────
+    quiz_sub:"Answer 6 questions and receive your personalized weighted scoring evaluation.",
+    quiz_complete:"COMPLETE",
+    quiz_disclaimer:"⚠ This assessment is for guidance only and does not guarantee a visa outcome. Final consular criteria may vary.",
+    res_breakdown_title:"Score Breakdown",
+    res_weak_title:"Areas to Strengthen",
+    result_cta:"I want my visa now →",result_retry:"Retake assessment",
+    q_next:"Next →",q_back:"← Back",q_calc:"See my result",
+    catNames:{
+      purpose:"Purpose of Travel",
+      employment:"Employment Stability",
+      financial:"Financial Capacity",
+      travelHistory:"Travel History",
+      ties:"Home Country Ties",
+      refusals:"Visa Refusals"
+    },
+    tiers:{
+      very_high:{ label:"⭐ VERY HIGH PROBABILITY", headline:"Strong candidate",        msg:"Your profile shows very strong signals. You're in an excellent position to apply. Start your process now!" },
+      high:     { label:"✅ HIGH PROBABILITY",       headline:"Good candidate",          msg:"You have a solid profile with minor risks. With proper preparation, your chances are very favorable." },
+      moderate: { label:"⚠ MODERATE PROBABILITY",   headline:"Preparation needed",     msg:"You have real possibilities, but key areas need strengthening. Our advisors can make a significant difference." },
+      low:      { label:"🔶 LOW PROBABILITY",        headline:"High refusal risk",       msg:"Your case needs work before applying. We recommend our strategic advisory to improve your profile." },
+      very_low: { label:"🔴 VERY LOW PROBABILITY",   headline:"Very likely refusal",     msg:"Do not apply yet. Our experts can help you build a stronger case over time." }
+    },
+    recs:{
+      purpose:[
+        "Prepare a detailed itinerary with specific dates, accommodation, and planned activities.",
+        "If you have an invitation letter, event registration, or admission letter, have it ready to present."
+      ],
+      employment:[
+        "Obtain an official employment letter stating your salary, job title, and tenure.",
+        "If self-employed, gather tax returns, active contracts, and bank statements."
+      ],
+      financial:[
+        "Present bank statements from the last 6 months showing consistent regular transactions.",
+        "If using a sponsor, include a sponsorship letter with proof of the sponsor's financial capacity."
+      ],
+      travelHistory:[
+        "Consider traveling to Schengen or Canada first to build a travel history record.",
+        "If you had prior overstays or violations, prepare a detailed written explanation."
+      ],
+      ties:[
+        "Document your ties: active employment contract, property deeds, children's birth certificates.",
+        "A letter from your employer confirming your scheduled return can be highly effective."
+      ],
+      refusals:[
+        "Analyze the exact reason for the prior refusal before applying again.",
+        "Present new, concrete evidence that directly addresses the documented reason for denial."
+      ]
+    },
+    questions:[
+      {
+        text:"How clearly defined and credible is your reason for travel?",
+        answers:[
+          "Specific, documented purpose (conference, school admission, full itinerary ready)",
+          "Clear general purpose (tourism with basic plan)",
+          "Vague purpose (e.g., 'just visiting')",
+          "Unclear or inconsistent purpose"
+        ]
+      },
+      {
+        text:"What is your current work or income situation?",
+        answers:[
+          "Stable job/business (12+ months, formal income proof available)",
+          "Recently employed or moderate stability",
+          "Informal / inconsistent income",
+          "Unemployed, no stable income"
+        ]
+      },
+      {
+        text:"Can you independently cover your travel expenses?",
+        answers:[
+          "Fully self-funded with strong bank history",
+          "Partially self-funded with sponsor support",
+          "Fully sponsored, weak personal finances",
+          "No clear funding proof"
+        ]
+      },
+      {
+        text:"What is your past international travel experience?",
+        answers:[
+          "Multiple visas (Schengen, UK, US, etc.) with full compliance",
+          "Some travel history, no violations",
+          "Minimal travel (few or no visas)",
+          "Prior overstays, refusals, or violations"
+        ]
+      },
+      {
+        text:"How strong are your ties to your home country?",
+        answers:[
+          "Strong ties (stable job, family, property, active studies)",
+          "Moderate ties (job OR family commitment)",
+          "Weak ties (limited provable commitments)",
+          "Very weak or no ties to home country"
+        ]
+      },
+      {
+        text:"Have you ever been denied a visa?",
+        answers:[
+          "No refusals — clean history",
+          "One refusal, well-explained with new evidence",
+          "Multiple refusals",
+          "Frequent refusals or misrepresentation on record"
+        ]
+      }
+    ],
+    explanation_template:"Your score of {score}/100 places you at the '{tier_label}' level. Your strongest category is '{strongest_cat}' ({strongest_score}/100), which is a positive signal for your case. However, your most impactful weak area is '{weakest_cat}' ({weakest_score}/100).",
+    explanation_no_weak:"Congratulations! You have no significant weak areas. Your profile is very strong."
+  }
+};
+
+// ══════════════════════════════════════════════
+// LANGUAGE ENGINE
+// ══════════════════════════════════════════════
+let lang = 'es';
+
+function applyLang(l) {
+  lang = l;
+  const t = T[l];
+  // data-t elements
+  document.querySelectorAll('[data-t]').forEach(el => {
+    const key = el.getAttribute('data-t');
+    if (t[key] !== undefined) el.innerHTML = t[key];
+  });
+  // data-nav elements
+  document.querySelectorAll('[data-nav]').forEach(el => {
+    const key = el.getAttribute('data-nav');
+    if (t[key]) el.textContent = t[key];
+  });
+  // nav cta
+  document.querySelectorAll('[data-nav-cta]').forEach(el => el.textContent = t.nav_cta);
+  // lang buttons
+  document.querySelectorAll('.lang-btn, .fl-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-lang-switch') === l);
+  });
+  // build price list
+  buildPriceList(t);
+  // build FAQ
+  buildFAQ(t);
+  // (re)build quiz steps
+  buildQuizSteps();
+  // meta
+  document.title = t.meta_title;
+  document.querySelector('meta[name="description"]').setAttribute('content', t.meta_desc);
+  document.documentElement.lang = l;
+}
+
+function buildPriceList(t) {
+  const ul = document.getElementById('priceList');
+  if (!ul) return;
+  ul.innerHTML = '';
+  (t.price_items || []).forEach(item => {
+    const li = document.createElement('li');
+    li.textContent = item;
+    ul.appendChild(li);
+  });
+}
+
+function buildFAQ(t) {
+  const list = document.getElementById('faqList');
+  if (!list) return;
+  list.innerHTML = '';
+  (t.faq_items || []).forEach((item, i) => {
+    const div = document.createElement('div');
+    div.className = 'faq-item';
+    div.innerHTML = `<button class="faq-q" onclick="toggleFaq(this)">${item.q}<span class="faq-icon">+</span></button><div class="faq-a"><p>${item.a}</p></div>`;
+    list.appendChild(div);
+  });
+}
+
+document.querySelectorAll('[data-lang-switch]').forEach(btn => {
+  btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang-switch')));
+});
+
+// ══════════════════════════════════════════════════════════════
+// VISA SCORING ENGINE v2.0 — Weighted, Modular, Bilingual
+// ══════════════════════════════════════════════════════════════
+
+// ─── CONFIG: Questions, Answers, Scores ───────────────────────
+const QUIZ_CONFIG = {
+  questions: [
+    {
+      id: 'Q1',
+      categoryKey: 'purpose',
+      weight: 0.15,
+      answers: [
+        { letter: 'A', score: 100 },
+        { letter: 'B', score: 75 },
+        { letter: 'C', score: 40 },
+        { letter: 'D', score: 10 }
+      ]
+    },
+    {
+      id: 'Q2',
+      categoryKey: 'employment',
+      weight: 0.20,
+      answers: [
+        { letter: 'A', score: 100 },
+        { letter: 'B', score: 70 },
+        { letter: 'C', score: 40 },
+        { letter: 'D', score: 10 }
+      ]
+    },
+    {
+      id: 'Q3',
+      categoryKey: 'financial',
+      weight: 0.15,
+      answers: [
+        { letter: 'A', score: 100 },
+        { letter: 'B', score: 70 },
+        { letter: 'C', score: 40 },
+        { letter: 'D', score: 10 }
+      ]
+    },
+    {
+      id: 'Q4',
+      categoryKey: 'travelHistory',
+      weight: 0.15,
+      answers: [
+        { letter: 'A', score: 100 },
+        { letter: 'B', score: 70 },
+        { letter: 'C', score: 40 },
+        { letter: 'D', score: 5 }
+      ]
+    },
+    {
+      id: 'Q5',
+      categoryKey: 'ties',
+      weight: 0.25,
+      answers: [
+        { letter: 'A', score: 100 },
+        { letter: 'B', score: 70 },
+        { letter: 'C', score: 40 },
+        { letter: 'D', score: 10 }
+      ]
+    },
+    {
+      id: 'Q6',
+      categoryKey: 'refusals',
+      weight: 0.10,
+      answers: [
+        { letter: 'A', score: 100 },
+        { letter: 'B', score: 70 },
+        { letter: 'C', score: 40 },
+        { letter: 'D', score: 5 }
+      ]
+    }
+  ],
+  tiers: [
+    { min: 85, key: 'very_high', color: '#2ecc71', bg: 'rgba(46,204,113,.18)', border: 'rgba(46,204,113,.4)' },
+    { min: 70, key: 'high',      color: '#5DADE2', bg: 'rgba(93,173,226,.18)', border: 'rgba(93,173,226,.4)' },
+    { min: 55, key: 'moderate',  color: '#F4C542', bg: 'rgba(244,197,66,.18)', border: 'rgba(244,197,66,.4)' },
+    { min: 40, key: 'low',       color: '#e67e22', bg: 'rgba(230,126,34,.18)', border: 'rgba(230,126,34,.4)' },
+    { min: 0,  key: 'very_low',  color: '#e74c3c', bg: 'rgba(231,76,60,.18)',  border: 'rgba(231,76,60,.4)'  }
+  ]
+};
+
+// ─── SCORING ENGINE ───────────────────────────────────────────
+function calculateVisaScore(answers) {
+  // Validate
+  const valid = ['A','B','C','D'];
+  const errors = [];
+  QUIZ_CONFIG.questions.forEach(q => {
+    if (!answers[q.id]) errors.push(`Missing answer for ${q.id}`);
+    else if (!valid.includes(answers[q.id])) errors.push(`Invalid answer for ${q.id}: ${answers[q.id]}`);
+  });
+  if (errors.length) return { error: errors.join('; ') };
+
+  const breakdown = {};
+  let rawScore = 0;
+
+  QUIZ_CONFIG.questions.forEach(q => {
+    const ans = q.answers.find(a => a.letter === answers[q.id]);
+    const rawCatScore = ans ? ans.score : 0;
+    breakdown[q.categoryKey] = rawCatScore;
+    rawScore += rawCatScore * q.weight;
+  });
+
+  const score = Math.min(100, Math.max(1, Math.round(rawScore)));
+
+  // Tier
+  const tier = QUIZ_CONFIG.tiers.find(t => score >= t.min);
+
+  // Weak areas (score < 50)
+  const weakAreas = Object.entries(breakdown)
+    .filter(([, v]) => v < 50)
+    .map(([k]) => k);
+
+  return { score, tier, breakdown, weakAreas };
+}
+
+// ─── RECOMMENDATION ENGINE ────────────────────────────────────
+function generateRecommendations(weakAreas, lang) {
+  const t = T[lang];
+  return weakAreas.flatMap(area => t.recs[area] || []);
+}
+
+// ─── EXPLANATION GENERATOR ───────────────────────────────────
+function generateExplanation(result, lang) {
+  const t = T[lang];
+  const { score, tier, breakdown, weakAreas } = result;
+  const strongest = Object.entries(breakdown).sort((a,b) => b[1]-a[1])[0];
+  const weakest = Object.entries(breakdown).sort((a,b) => a[1]-b[1])[0];
+  const catNames = t.catNames;
+  let exp = t.explanation_template
+    .replace('{score}', score)
+    .replace('{tier_label}', t.tiers[tier.key].label)
+    .replace('{strongest_cat}', catNames[strongest[0]])
+    .replace('{strongest_score}', strongest[1])
+    .replace('{weakest_cat}', catNames[weakest[0]])
+    .replace('{weakest_score}', weakest[1]);
+  if (weakAreas.length === 0) exp += ' ' + t.explanation_no_weak;
+  return exp;
+}
+
+// ─── QUIZ STATE ───────────────────────────────────────────────
+let quizCurrentStep = 0; // 0-based index
+const quizAnswers = {}; // { Q1: 'A', Q2: 'B', ... }
+
+// ─── UI BUILDER ───────────────────────────────────────────────
+function buildQuizSteps() {
+  const container = document.getElementById('quizSteps');
+  if (!container) return;
+  const t = T[lang];
+  container.innerHTML = '';
+
+  QUIZ_CONFIG.questions.forEach((q, idx) => {
+    const step = document.createElement('div');
+    step.className = 'quiz-step' + (idx === 0 ? ' active' : '');
+    step.dataset.step = idx;
+
+    const isLast = idx === QUIZ_CONFIG.questions.length - 1;
+    const catLabel = t.catNames[q.categoryKey];
+    const weightPct = Math.round(q.weight * 100);
+    const qData = t.questions[idx];
+
+    step.innerHTML = `
+      <div class="quiz-cat-pill">
+        <span>${catLabel}</span>
+        <span class="quiz-cat-weight">· ${weightPct}%</span>
+      </div>
+      <div class="quiz-q">${qData.text}</div>
+      <div class="quiz-options">
+        ${q.answers.map((ans, ai) => `
+          <button class="quiz-opt${quizAnswers[q.id] === ans.letter ? ' selected' : ''}"
+            data-qid="${q.id}" data-letter="${ans.letter}"
+            onclick="selectOpt(this)">
+            <span class="opt-letter">${ans.letter}</span>
+            <span>${qData.answers[ai]}</span>
+          </button>`).join('')}
+      </div>
+      <div class="quiz-nav">
+        <div class="quiz-nav-left">
+          ${idx > 0 ? `<button class="quiz-btn-back" onclick="prevStep()">${t.q_back}</button>` : '<span></span>'}
+        </div>
+        <div class="quiz-nav-right">
+          <button class="quiz-btn-next" id="nextBtn_${idx}"
+            onclick="${isLast ? 'showResult()' : 'nextStep()'}"
+            ${!quizAnswers[q.id] ? 'disabled' : ''}>
+            ${isLast ? t.q_calc : t.q_next}
+          </button>
+        </div>
+      </div>`;
+    container.appendChild(step);
+  });
+  updateQuizMeta();
+}
+
+function selectOpt(btn) {
+  const qid = btn.getAttribute('data-qid');
+  const letter = btn.getAttribute('data-letter');
+  const step = btn.closest('.quiz-step');
+  step.querySelectorAll('.quiz-opt').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  quizAnswers[qid] = letter;
+  // Enable next button
+  const stepIdx = parseInt(step.dataset.step);
+  const nextBtn = document.getElementById('nextBtn_' + stepIdx);
+  if (nextBtn) nextBtn.disabled = false;
+}
+
+function updateQuizMeta() {
+  const t = T[lang];
+  const total = QUIZ_CONFIG.questions.length;
+  const frac = document.getElementById('quizStepFrac');
+  const label = document.getElementById('quizStepLabel');
+  const bar = document.getElementById('quizBar');
+  if (frac) frac.textContent = `${quizCurrentStep + 1} / ${total}`;
+  if (label && t.catNames) {
+    const q = QUIZ_CONFIG.questions[quizCurrentStep];
+    label.textContent = t.catNames[q.categoryKey].toUpperCase();
+  }
+  if (bar) bar.style.width = `${(quizCurrentStep / total) * 100}%`;
+}
+
+function nextStep() {
+  const cur = document.querySelector(`.quiz-step[data-step="${quizCurrentStep}"]`);
+  if (cur) cur.classList.remove('active');
+  quizCurrentStep++;
+  const next = document.querySelector(`.quiz-step[data-step="${quizCurrentStep}"]`);
+  if (next) next.classList.add('active');
+  updateQuizMeta();
+}
+
+function prevStep() {
+  const cur = document.querySelector(`.quiz-step[data-step="${quizCurrentStep}"]`);
+  if (cur) cur.classList.remove('active');
+  quizCurrentStep--;
+  const prev = document.querySelector(`.quiz-step[data-step="${quizCurrentStep}"]`);
+  if (prev) prev.classList.add('active');
+  updateQuizMeta();
+}
+
+// ─── SHOW RESULT ─────────────────────────────────────────────
+function showResult() {
+  const t = T[lang];
+  const result = calculateVisaScore(quizAnswers);
+  if (result.error) { alert('Error: ' + result.error); return; }
+
+  const { score, tier, breakdown, weakAreas } = result;
+
+  // Hide steps, show result
+  document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+  document.getElementById('quizBar').style.width = '100%';
+  const resultEl = document.getElementById('quizResult');
+  resultEl.classList.add('active');
+
+  // Score circle
+  document.getElementById('resultPct').textContent = score;
+  const arc = document.getElementById('resultArc');
+  const circumference = 395;
+  arc.style.stroke = tier.color;
+  setTimeout(() => { arc.style.strokeDashoffset = circumference - (score / 100) * circumference; }, 100);
+
+  // Tier badge + label
+  const badge = document.getElementById('resultTierBadge');
+  const tierData = t.tiers[tier.key];
+  badge.textContent = tierData.label;
+  badge.style.cssText = `background:${tier.bg};border:1px solid ${tier.border};color:${tier.color}`;
+  document.getElementById('resultLabel').textContent = tierData.headline;
+  document.getElementById('resultMsg').textContent = tierData.msg;
+
+  // Breakdown
+  const bdTitle = document.getElementById('bdTitle');
+  if (bdTitle) bdTitle.textContent = t.res_breakdown_title;
+  const grid = document.getElementById('breakdownGrid');
+  grid.innerHTML = '';
+  QUIZ_CONFIG.questions.forEach(q => {
+    const catScore = breakdown[q.categoryKey];
+    const barColor = catScore >= 70 ? '#2ecc71' : catScore >= 40 ? '#F4C542' : '#e74c3c';
+    const row = document.createElement('div');
+    row.className = 'breakdown-row';
+    row.innerHTML = `
+      <div class="breakdown-label">
+        <span>${t.catNames[q.categoryKey]}</span>
+        <span>${Math.round(q.weight * 100)}%</span>
+      </div>
+      <div class="breakdown-bar-bg">
+        <div class="breakdown-bar-fill" style="width:0%;background:${barColor}" data-target="${catScore}"></div>
+      </div>
+      <div class="breakdown-score-val">${catScore}/100</div>`;
+    grid.appendChild(row);
+  });
+  // animate bars
+  setTimeout(() => {
+    grid.querySelectorAll('.breakdown-bar-fill').forEach(bar => {
+      bar.style.width = bar.dataset.target + '%';
+    });
+  }, 300);
+
+  // Weak areas + recommendations
+  const weakSection = document.getElementById('weakSection');
+  const weakTitle = document.getElementById('weakTitle');
+  const weakTags = document.getElementById('weakTags');
+  const recsList = document.getElementById('recsList');
+  if (weakAreas.length > 0) {
+    weakSection.style.display = 'block';
+    if (weakTitle) weakTitle.textContent = t.res_weak_title;
+    weakTags.innerHTML = weakAreas.map(a =>
+      `<span class="weak-tag">⚠ ${t.catNames[a]}</span>`).join('');
+    const recs = generateRecommendations(weakAreas, lang);
+    recsList.innerHTML = recs.map(r => `<div class="rec-item">→ ${r}</div>`).join('');
+  } else {
+    weakSection.style.display = 'none';
+  }
+
+  // Explanation
+  document.getElementById('resultExplanation').textContent = generateExplanation(result, lang);
+
+  // Disclaimer
+  const disc = document.getElementById('quizDisclaimer');
+  if (disc) disc.textContent = t.quiz_disclaimer;
+
+  // Update step label to show complete
+  const stepLabel = document.getElementById('quizStepLabel');
+  if (stepLabel) stepLabel.textContent = t.quiz_complete || 'COMPLETE';
+}
+
+function resetQuiz() {
+  quizCurrentStep = 0;
+  QUIZ_CONFIG.questions.forEach(q => delete quizAnswers[q.id]);
+  document.getElementById('quizResult').classList.remove('active');
+  document.getElementById('resultArc').style.strokeDashoffset = '395';
+  buildQuizSteps();
+}
+
+// ── FAQ TOGGLE ─────────────────────────────────────────────────
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// ── MOBILE MENU ───────────────────────────────────────────────
+function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
+function closeMenu()  { document.getElementById('mobileMenu').classList.remove('open'); }
+
+// ── INIT ──────────────────────────────────────────────────────
+applyLang('es');
+</script>
+</body>
+</html>
